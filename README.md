@@ -1,12 +1,12 @@
 # Olá, eu sou a Bruna Guimarães! 👩‍💻
 
-### Estudante de Engenharia de Software | Estágio em Front-end | HTML, CSS e JavaScript
+### Estudante de Engenharia de Software | Estágio em Engenharia de Software
 
 📍 Curitiba, Paraná — Brasil
 
 🎓 Graduanda em Engenharia de Software
 
-💻 Busco meu primeiro estágio em Desenvolvimento Front-end.
+💻 Busco meu primeiro estágio em Engenharia de Software.
 
 ---
 
@@ -22,7 +22,7 @@ Essa combinação me permite explorar tecnologia tanto pelo lado técnico quanto
 
 Atualmente, estou aprimorando meus conhecimentos em lógica de programação, desenvolvimento web, Python e fundamentos de Engenharia de Software.
 
-**🎯 Meu objetivo:** estágio em Desenvolvimento Front-end ou Desenvolvimento Web, em Curitiba ou remoto no Brasil.
+**🎯 Meu objetivo:** estágio em Engenharia de Software, em Curitiba ou remoto no Brasil. Tenho interesse em desenvolvimento, testes, automação e IA aplicada.
 
 ---
 
