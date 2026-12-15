@@ -1,12 +1,12 @@
 # Olá, eu sou a Bruna Guimarães! 👩‍💻
 
-### Estudante de Engenharia de Software | Desenvolvimento Web | Inteligência Artificial
+### Estudante de Engenharia de Software | Estágio em Front-end | HTML, CSS e JavaScript
 
 📍 Curitiba, Paraná — Brasil
 
 🎓 Graduanda em Engenharia de Software
 
-💻 Em desenvolvimento profissional para minha primeira oportunidade na área de tecnologia.
+💻 Busco meu primeiro estágio em Desenvolvimento Front-end.
 
 ---
 
@@ -22,7 +22,7 @@ Essa combinação me permite explorar tecnologia tanto pelo lado técnico quanto
 
 Atualmente, estou aprimorando meus conhecimentos em lógica de programação, desenvolvimento web, Python e fundamentos de Engenharia de Software.
 
-**🎯 Meu objetivo:** conquistar uma oportunidade de estágio em tecnologia, contribuir com projetos reais e evoluir como desenvolvedora.
+**🎯 Meu objetivo:** estágio em Desenvolvimento Front-end ou Desenvolvimento Web, em Curitiba ou remoto no Brasil.
 
 ---
 
@@ -61,7 +61,7 @@ Atualmente, estou aprimorando meus conhecimentos em lógica de programação, de
 
 ### 📝 [Task Flow — Gerenciador de Tarefas](https://github.com/BrunaGuimaraes2/todo-app)
 
-Projeto web de organização de tarefas com HTML, CSS e JavaScript.
+Aplicação web de estudos com HTML, CSS e JavaScript. Permite cadastrar e concluir tarefas, filtrar por status e salvar os dados no próprio navegador.
 
 ### 🎓 [Sistema de Cadastro de Alunos](https://github.com/BrunaGuimaraes2/projeto-cadastro-alunos)
 
